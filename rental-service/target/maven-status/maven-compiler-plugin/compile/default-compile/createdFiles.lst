@@ -1,9 +1,0 @@
-com/example/rental/client/CarResponse.class
-com/example/rental/service/RentalService.class
-com/example/rental/client/PaymentClient.class
-com/example/rental/client/CarClient.class
-com/example/rental/entity/Rental.class
-com/example/rental/client/PaymentRequest.class
-com/example/rental/repository/RentalRepository.class
-com/example/rental/controller/RentalController.class
-com/example/rental/RentalApplication.class

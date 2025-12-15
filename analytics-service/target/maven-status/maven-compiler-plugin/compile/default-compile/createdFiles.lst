@@ -1,8 +1,0 @@
-com/example/analytics/config/WebClientConfig.class
-com/example/analytics/service/AnalyticsService.class
-com/example/analytics/dto/CarResponse.class
-com/example/analytics/dto/CarResponse$Embedded.class
-com/example/analytics/dto/CarDto.class
-com/example/analytics/AnalyticsApplication.class
-com/example/analytics/dto/RentalDto.class
-com/example/analytics/controller/AnalyticsController.class

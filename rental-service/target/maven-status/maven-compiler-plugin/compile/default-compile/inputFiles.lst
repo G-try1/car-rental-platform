@@ -1,8 +1,0 @@
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/RentalApplication.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/client/CarClient.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/client/CarResponse.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/client/PaymentClient.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/controller/RentalController.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/entity/Rental.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/repository/RentalRepository.java
-/Users/benotman/Downloads/archProject/rental-service/src/main/java/com/example/rental/service/RentalService.java
